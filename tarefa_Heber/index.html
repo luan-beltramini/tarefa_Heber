@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventário — Valdrik Ironforge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Palatino+Linotype&family=Garamond&family=MedievalSharp&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="painelJanela" class="painel-janela">
+    <span class="painel-simbolo">⚙</span>
+    Viewport: <span id="larguraJanela">—</span> × <span id="alturaJanela">—</span>
+    <span class="painel-simbolo">⚙</span>
+  </div>
+
+  <header class="cabecalho">
+    <div class="cabecalho-topo-ornamento"></div>
+    <div class="cabecalho-inner">
+      <div class="logo-area">
+        <div class="brasao">☩</div>
+        <div class="titulo-area">
+          <div class="titulo-pre">— Repositório do Lorde Morto-Vivo —</div>
+          <h1>Inventário de Valdrik Ironforge</h1>
+          <div class="titulo-sub">Senhor das Cinzas · Vila de Valirian · Primeiro Lar</div>
+        </div>
+        <div class="brasao brasao-dir">☩</div>
+      </div>
+    </div>
+    <div class="cabecalho-base-ornamento"></div>
+  </header>
+
+  <main class="container">
+
+    <section class="secao-formulario painel-ds">
+      <div class="painel-cabecalho">
+        <div class="painel-linha-ornamento"></div>
+        <h2><span class="h2-icone">⚒</span> Adquirir Equipamento</h2>
+        <div class="painel-linha-ornamento"></div>
+      </div>
+      <div class="formulario-grid" id="formularioItem">
+        <div class="campo-grupo">
+          <label for="nomeItem">Denominação</label>
+          <input type="text" id="nomeItem" placeholder="Nome do artefato..." required />
+        </div>
+        <div class="campo-grupo">
+          <label for="precoItem">Almas (preço)</label>
+          <input type="number" id="precoItem" placeholder="0" min="0" required />
+        </div>
+        <div class="campo-grupo">
+          <label for="categoriaItem">Categoria</label>
+          <select id="categoriaItem">
+            <option value="Armas">Armas</option>
+            <option value="Armaduras">Armaduras</option>
+            <option value="Poções">Poções</option>
+            <option value="Acessórios">Acessórios</option>
+          </select>
+        </div>
+        <div class="campo-grupo">
+          <label for="quantidadeItem">Quantidade</label>
+          <input type="number" id="quantidadeItem" placeholder="1" min="1" required />
+        </div>
+        <div class="campo-grupo campo-imagem">
+          <label for="imagemItem">Arquivo de Imagem</label>
+          <input type="text" id="imagemItem" placeholder="item.png" />
+        </div>
+        <button class="btn btn-adicionar" id="btnAdicionar">
+          <span class="btn-icone">+</span> Guardar no Inventário
+        </button>
+      </div>
+    </section>
+
+    <section class="secao-acoes painel-ds">
+      <div class="painel-cabecalho">
+        <div class="painel-linha-ornamento"></div>
+        <h2><span class="h2-icone">✦</span> Ações do Portador da Maldição</h2>
+        <div class="painel-linha-ornamento"></div>
+      </div>
+      <div class="acoes-grid">
+        <button class="btn btn-desconto" id="btnDesconto">
+          <span class="btn-icone">↓</span> Barganha das Almas <span class="badge">−10%</span>
+        </button>
+        <button class="btn btn-filtro" id="btnFiltro">
+          <span class="btn-icone">⊙</span> Filtrar Estus
+        </button>
+        <button class="btn btn-restaurar" id="btnRestaurar">
+          <span class="btn-icone">↺</span> Restaurar Fogueira
+        </button>
+        <button class="btn btn-ouro" id="btnOuro">
+          <span class="btn-icone">☯</span> Calcular Almas
+        </button>
+      </div>
+      <div id="resultadoOuro" class="resultado-ouro"></div>
+    </section>
+
+    <section class="secao-inventario painel-ds">
+      <div class="painel-cabecalho">
+        <div class="painel-linha-ornamento"></div>
+        <h2><span class="h2-icone">⚔</span> Baú do Lorde</h2>
+        <div class="painel-linha-ornamento"></div>
+      </div>
+      <div id="gradeItens" class="grade-itens"></div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-linha"></div>
+    <p>☩ &nbsp; "Que as Chamas Perdurem" &nbsp; — &nbsp; SENAI Ribeirão Preto · Desenvolvimento Web Front-End &nbsp; ☩</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
